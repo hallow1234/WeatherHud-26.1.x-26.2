@@ -30,7 +30,7 @@ Requires JDK 25. Run `build.bat` or:
 ./gradlew build --no-daemon
 ```
 
-#天气HUD
+# 天气HUD
 
 一个在HUD上提供小型天气计数显示的模组。
 
