@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "weatherhud",
+	"version": "${version}",
+	"name": "Weather Hud",
+	"description": "A mod that renders the weather counters of the world",
+	"authors": [
+		"rober"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/rober/weatherhud"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/weatherhud/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.rober.weatherhud.WeatherHud"
+		],
+		"client": [
+			"net.rober.weatherhud.WeatherHudClient"
+		]
+	},
+	"mixins": [
+		"weatherhud.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": ">=26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
